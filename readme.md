@@ -8,4 +8,4 @@ The repo consists of a series of notebooks to perform tasks from raw data retrie
 
 The data directory is not online. Instead, the dataset collection for the completion task (i.e. tile, abstract, and first sentence(s) as generation context) is made public [on kaggle](https://www.kaggle.com/datasets/rusenyasar/detection-completion/data).
 
-The manuscript discussing some background and an analysis of inference results is included [here](files/detection_llm_science_paper.pdf).
+The manuscript discussing some background and an analysis of inference results is included [under the files directory](files/detection_llm_science_paper.pdf).
